@@ -1,6 +1,15 @@
 # Project management 
 Create, Check, Delete, and review the issues on 
 https://github.com/orgs/ampacsvn/projects/13
+## app-release(16/12/2026)
+
+ 
+app release note:
+1. apply new icons
+
+[ParadiseV1.0.31](https://raw.githubusercontent.com/ampacsvn/app-release/refs/heads/master/App/app_release_16_dec_1.0.31.apk.zip)
+
+
 ## app-release(17/11/2026)
 
  
